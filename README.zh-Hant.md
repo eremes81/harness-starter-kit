@@ -2,6 +2,8 @@
 
 **🌐 語言：** [한국어 — 原文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [简体中文](README.zh-Hans.md) · **繁體中文**
 
+📖 從零搭建這套結構（記憶、鉤子與復盤）的免費書 → [遊戲策劃實務即用的 AI · Claude Code 活用法](https://github.com/eremes81/game-design-ai-practice-zh-hant)
+
 <!-- translator-note -->
 > **譯註** — 本指南由韓文 [README.md](README.md) 在 AI 輔助下翻譯而成。韓文原文保留在本儲存庫中，程式碼、路徑與數字均未改動。
 > 本工具包是韓文書籍 [『직장인을 위한 AI 업무 설계의 기술』](https://www.yes24.com/product/goods/196815993)（Hanbit Media，韓文）的配套程式碼，因此工具包內部的內容全部維持韓文，包括 `2장/` … `13장/` 這樣的資料夾名稱（每章一個存放可執行程式碼的資料夾；장 = 「章」）、範例記憶、`CLAUDE.md`、程式碼註解以及腳本輸出的訊息。

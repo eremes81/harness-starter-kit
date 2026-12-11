@@ -2,6 +2,8 @@
 
 **🌐 语言：** [한국어 — 原文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · **简体中文** · [繁體中文](README.zh-Hant.md)
 
+📖 从零搭建这套结构（记忆、钩子与复盘）的免费书 → [游戏策划实务即用的 AI · Claude Code 活用法](https://github.com/eremes81/game-design-ai-practice-zh-hans)
+
 <!-- translator-note -->
 > **译注** — 本指南由韩文 [README.md](README.md) 在 AI 辅助下翻译而成。韩文原文保留在本仓库中，代码、路径与数字均未改动。
 > 本工具包是韩文图书 [『직장인을 위한 AI 업무 설계의 기술』](https://www.yes24.com/product/goods/196815993)（Hanbit Media，韩文）的配套代码，因此工具包内部的内容全部保持韩文，包括 `2장/` … `13장/` 这样的文件夹名（每章一个存放可运行代码的文件夹；장 = “章”）、示例记忆、`CLAUDE.md`、代码注释以及脚本输出的信息。

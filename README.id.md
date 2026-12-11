@@ -2,6 +2,8 @@
 
 **🌐 Bahasa:** [한국어 — Asli](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [ไทย](README.th.md) · **Bahasa Indonesia** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
+📖 Buku gratis yang membangun struktur ini (memori, hook, retrospektif) dari awal → [AI dan Claude Code untuk Praktik Game Design](https://github.com/eremes81/game-design-ai-practice-id)
+
 <!-- translator-note -->
 > **Catatan penerjemah** — Panduan ini diterjemahkan dari [README.md](README.md) berbahasa Korea dengan bantuan AI. Naskah asli berbahasa Korea tetap tersimpan di repositori ini, dan kode, jalur (*path*), serta angka tidak diubah.
 > Kit ini merupakan kode pendamping buku berbahasa Korea [『직장인을 위한 AI 업무 설계의 기술』](https://www.yes24.com/product/goods/196815993) (Hanbit Media, bahasa Korea). Oleh karena itu, seluruh isi kit tetap berbahasa Korea, yaitu nama folder seperti `2장/` … `13장/` (satu folder berisi kode yang dapat dijalankan untuk setiap bab buku; 장 = "bab"), contoh memori, `CLAUDE.md`, komentar kode, dan pesan yang ditampilkan skrip.

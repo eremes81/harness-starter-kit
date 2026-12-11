@@ -2,6 +2,8 @@
 
 **🌐 言語:** [한국어 — 原文](README.md) · [English](README.en.md) · **日本語** · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
+📖 この構造（メモリ・フック・振り返り）を一から組み立てる無料の本 → [ゲームプランナーのための AI 実務ワークフロー](https://github.com/eremes81/game-design-ai-practice-ja)
+
 <!-- translator-note -->
 > **訳注** — このガイドは、韓国語の [README.md](README.md) を AI の支援を受けて翻訳したものです。韓国語の原文はこのリポジトリにそのまま残しており、コード・パス・数値は変えていません。
 > このキットは韓国語の書籍 [『직장인을 위한 AI 업무 설계의 기술』](https://www.yes24.com/product/goods/196815993)（ハンビットメディア、韓国語）の付録です。そのため、キットの中身はすべて韓国語のままです。`2장/` … `13장/` のようなフォルダ名（本の章ごとに、実行できるコードを収めたフォルダです。장 =「章」）、例のメモリ、`CLAUDE.md`、コードのコメント、スクリプトのメッセージがこれにあたります。
