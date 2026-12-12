@@ -4,6 +4,8 @@
 
 📖 이 구조(메모리·훅·회고)를 처음부터 만들어 가는 무료 책 → [게임 기획 실무에서 바로 쓰는 AI·클로드 코드 활용법](https://github.com/eremes81/game-design-ai-practice)
 
+🧭 저자가 실제로 쓰는 하네스 전체판(Claude Code · Codex · Gemini CLI · Grok Build) → [personal-harness-kit](https://github.com/eremes81/personal-harness-kit)
+
 > 책 부록. **받아서 폴더째 AI 코딩 에이전트로 열면 바로 도는** 최소 하네스입니다.
 > Claude Code 기준으로 설명하지만, **OpenAI Codex · Gemini CLI · Grok Build 에서도 같은 폴더가 그대로 돕니다**(§6).
 > 챗봇을 "그때그때 쓰는" 단계에서, **내 규칙을 기억하고 자동으로 적용하는 동료**로
