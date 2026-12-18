@@ -4,7 +4,7 @@
 
 📖 Free book that builds this structure (memory, hooks, retrospectives) from scratch → [AI Workflow for Game Designers](https://github.com/eremes81/game-design-ai-practice-en)
 
-🧭 The full harness the author actually uses (Claude Code · Codex · Gemini CLI · Grok Build) → [personal-harness-kit](https://github.com/eremes81/personal-harness-kit/blob/main/README.en.md)
+🧭 The full harness the author actually uses (Claude Code · Codex · Gemini CLI · Grok Build) → [personal-harness-kit](https://github.com/eremes81/personal-harness-kit/blob/main/README.en.md) · [5-minute quickstart](https://github.com/eremes81/personal-harness-kit/blob/main/README.en.md#-5-minute-quickstart-verify-your-first-rule)
 
 <!-- translator-note -->
 > **Translator's note** — This guide was translated from the Korean [README.md](README.md) with AI assistance. The Korean original stays in this repository, and code, paths and numbers are unchanged.
